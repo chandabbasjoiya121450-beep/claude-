@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-single
+*.local
+.DS_Store
+.vite
+npm-debug.log*
+
+# dev-only screenshot tooling
+shots/
+shot.mjs
+shot2.mjs
